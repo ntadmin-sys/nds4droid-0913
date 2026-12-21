@@ -10,8 +10,8 @@ android {
         // 原 minSdk 10：NDK 25 支持的最低平台为 21，且 64 位 ABI 要求 21+
         minSdk 21
         targetSdk 33
-        versionCode 137
-        versionName '137-menu-tint'
+        versionCode 138
+        versionName '138-clean-menu'
 
         ndk {
             abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64'

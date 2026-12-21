@@ -900,11 +900,8 @@ public class MainActivity extends Activity implements OnSharedPreferenceChangeLi
 		menuRow(root, getString(R.string.menu_lid), true, new View.OnClickListener() {
 			public void onClick(View v) { dlg.dismiss(); handleMenuId(R.id.lid); }
 		});
-		/* V133: 一键切换画面后端（GL 黑屏时用来立刻退回画布） */
-		menuRow(root, getString(glMode ? R.string.menu_backend_gl : R.string.menu_backend_canvas),
-				true, new View.OnClickListener() {
-			public void onClick(View v) { dlg.dismiss(); toggleVideoBackend(); }
-		});
+		/* V138: 菜单里的「渲染后端」去掉了，后端只在 设置 → 显示 → 画面后端 里切
+		   （游戏中途切层风险大，且这一项容易被误触）。 */
 		menuRow(root, getString(R.string.Settings), true, new View.OnClickListener() {
 			public void onClick(View v) { dlg.dismiss(); handleMenuId(R.id.settings); }
 		});
