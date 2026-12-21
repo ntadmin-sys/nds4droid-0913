@@ -1,0 +1,228 @@
+<resources>
+
+	<!-- Release 1 -->
+    <string name="app_name">nds4droid</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="menu_settings">Configurações</string>
+    <string name="title_activity_main">nds4droid</string>
+	<string-array name="file_options">
+		<!--item>Renomear</item--> 
+		<item>Deletar</item>
+		<!--item>Cortar</item-->
+		<!--item>Copiar</item-->
+		<item>Mandar para...</item>
+	</string-array>
+	<string name="rom_error">Aconteceu um problema carregando este jogo ;(</string>
+	<string name="OK">OK</string>
+	<string name="location">Localização</string>
+    <string name="cant_read_folder">Pasta não pode ser lida</string>
+    <string name="nnew">Novo</string>
+    <string name="select">Selecionar</string>
+    <string name="file_name">Nome do arquivo:</string>
+    <string name="cancel">Cancelar</string>
+    <string name="create">Salvar dados</string>
+    <string name="no_data">Sem dados</string>
+    <color name="gray">#ffff0000</color>
+    <string name="err">Erro</string>
+    <string name="Load">Selecionar</string>
+    <string name="QuickSave">Salvar rápido</string>
+    <string name="QuickRestore">Restaurar rápido</string>
+    <string name="SaveState">Salvar estado</string>
+    <string name="RestoreState">Restaurar estado</string>
+    <string name="Settings">Configurações</string>
+
+    <!-- Release 2 -->
+    <string name="touchnotify">Para escolher entre, tela touch e setas, aperte o botão circular touch na parte de cima.</string>
+    <string name="frameskip">Saltar Frames</string>
+    <string name="frameskipdesc">Quantos frames eu devo saltar? Ajuda a emulação alcançar a velocidade original.</string>
+    <string name="vsync">VSync</string>
+    <string name="vsyncdesc">Somente desenha na tela no espaço entre um frame e outro. Pode lentar a emulação porém desliga-lo pode causar desfunções no gráfico.</string>
+    <string name="fps">Mostrar FPS</string>
+    <string name="fpsdesc">Mostra "frames per second" na tela</string>
+    <string name="showtouchmsg">Mostrar menssagem ao usar touch</string>
+    <string name="showtouchmsgdesc">Mostra menssagem quando escolhendo entre setas e touchscreen.</string>
+
+    <!-- Release 3 -->
+    <string name="loading">Carregando</string>    
+
+    <!-- Release 4 -->
+    <string name="filter">Filtro de tela</string>
+    <string name="filterdesc">Filtro quando aumentando a resolução do nds na sua tela. Aumentando diminuirá a performance.</string>
+
+    <!-- Release 5 -->
+    <string name="threedrenderer">Suporte 3D</string>
+    <string name="threedrendererdesc">Qual driver de suporte 3D usar.</string>
+    <string-array name ="threed_options">
+        <item>Nenhuma</item>
+        <item>OpenGL</item>
+        <item>Sistema</item>
+    </string-array>
+    <string name="sound">Ativar som</string>
+    <string name="sounddesc">Ativar processo e reprodução do áudio. Desativando pode melhorar a performance.</string>
+    <string name="showsoundmsg">Som ativado</string>
+    <string name="showsoundmsgdesc">Mostrar pergunta ao usuário antes de ativar a reprodução do áudio.</string>
+    <string name="soundmsg">Você tem certeza que deseja ativar o som? Ativando-o pode causar a perda de 3 a 5 Frames por segundo.</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    
+    <!-- Release 8 -->
+    <string name="Display">Display</string>
+    <string name="Controls">Controles</string>
+    <string name="EditLayout">Editar o modo dos controles</string>
+    <string name="EditLayoutDesc">Edite a posição dos controles</string>
+    <string name="UseTouchPort">Modo de retratação</string>
+    <string name="UseTouchPortDesc">Use controles em modo de retratação.</string>
+    <string name="UseTouchLand">Modo de visualização</string>
+    <string name="UseTouchLandDesc">Use controles maiores.</string>
+    <string name="ResetLayout">Resetar controles</string>
+    <string name="ResetLayoutDesc">Resetar configurações dos controles.</string>
+    <string name="Sound">Som</string>
+    <string name="LCDSwap">Trocar LCDs</string>
+    <string name="LCDSwapDesc">Troque a localização da tela touch e a tela normal.</string>
+    <string name="ButtonTrans">Transparência dos botões</string>
+    <string name="ButtonTransDesc">Transparência dos botões na tela.</string>
+    <string name="Haptic">Haptic feedback</string>
+    <string name="HapticDesc">Fornece Haptic feedback se o aparelho suportar.</string>
+    <string name="KeymapDialogDesc">Presione uma tecla para mapear o botão</string>
+    <string name="KeymapValuePreface">Atualmente mapeado em...</string>
+    <string name="EditKeymap">Editar mapeamentos de teclas</string>
+    <string name="EditKeymapDesc">Use o mapeamento das teclas do seu celular para usar no DS.</string>
+    <string name="Up">Cima</string>
+    <string name="Down">Baixo</string>
+    <string name="Left">Esquerda</string>
+    <string name="Right">Direita</string>
+    <string name="A">A</string>
+    <string name="B">B</string>
+    <string name="X">X</string>
+    <string name="Y">Y</string>
+    <string name="Select">Start</string>
+    <string name="Start">Select</string>
+    <string name="L">L</string>
+    <string name="R">R</string>
+    <string name="Touch">Touch</string>
+    
+    <!-- Do not translate -->
+    
+    
+
+	<!-- fork: UI 补齐 -->
+	<string name="menu_fill_toggle">Preencher a tela (esticar)</string>
+	<string name="menu_on">Ligado</string>
+	<string name="menu_off">Desligado</string>
+	<string name="menu_resume">Continuar jogo</string>
+	<string name="menu_save_slot">Salvar no slot…</string>
+	<string name="menu_restore_slot">Carregar do slot…</string>
+	<string name="menu_back">Voltar</string>
+	<string name="menu_slot_save_title">Salvar em qual slot?</string>
+	<string name="menu_slot_load_title">Carregar de qual slot?</string>
+	<string name="menu_autosave">Salvamento automático</string>
+	<string name="menu_slot_prefix">Slot %1$d</string>
+	<string name="menu_lid">Fechar / abrir a tampa</string>
+	<string name="cannot_read_dir">Não é possível ler a pasta: falta permissão de armazenamento. Autorize o acesso em Configurações → Aplicativos → nds4droid → Permissões e tente novamente.</string>
+	<string name="storage_permission_hint">Conceda \"Acesso a todos os arquivos\" a este aplicativo nas configurações do sistema, caso contrário algumas pastas não podem ser exploradas.</string>
+	<string name="LoadFromPicker">Carregar pelo seletor de arquivos (cartão SD suportado)</string>
+	<string name="ImportingRom">Importando ROM…</string>
+	<string name="ImportRomFailed">Falha ao importar a ROM: </string>
+
+	<!-- i18n 补齐 -->
+	<string name="JitSize">Tamanho do bloco JIT</string>
+	<string name="JitSizeDesc">Para os motores interpretador com threads / tinycc JIT, o tamanho de cada bloco JIT. 1 é o mais preciso, 100 o mais rápido.</string>
+	<string name="about">Sobre</string>
+	<string name="about1">nds4droid é um emulador de Nintendo DS gratuito e de código aberto.</string>
+	<string name="about2">nds4droid é o resultado de inúmeras horas de trabalho de dezenas de colaboradores. O núcleo de emulação usado é o DeSmuME.</string>
+	<string name="about3">Jeffrey Quesnelle é o desenvolvedor principal do nds4droid. O nds4droid é um produto de Sterling Heights, Michigan, Estados Unidos.</string>
+	<string name="about4">Agradecimento especial a gechdcb pela contribuição do interpretador com threads e do JIT lightning.</string>
+	<string name="about5">Site do nds4droid: http://nds4droid.com\nSite do DeSmuME: http://desmume.org</string>
+	<string name="EnableFog">Ativar névoa</string>
+	<string name="EnableFogDesc">Ao usar o renderizador de software, ativa o processamento dos efeitos de névoa.</string>
+	<string name="EnableAutosave">Ativar salvamento automático</string>
+	<string name="EnableAutosaveDesc">Salva automaticamente o estado do jogo em intervalos regulares.</string>
+	<string name="AutosaveFrequency">Frequência do salvamento automático</string>
+	<string name="AutosaveFrequencyDesc">Com que frequência o salvamento automático salva o estado do jogo.</string>
+	<string name="Rescan">Procurar novamente</string>
+	<string name="FileBrowser">Gerenciador de arquivos</string>
+	<string name="ScanningForROMs">Procurando no armazenamento externo…</string>
+	<string name="DisableROMBrowser">Desativar navegador de ROM</string>
+	<string name="DisableROMBrowserDesc">Desativa a busca automática de ROM; mostra o gerenciador de arquivos ao iniciar.</string>
+
+	<!-- i18n 补齐 -->
+	<string name="DontRotateLCDs">Não girar os LCDs</string>
+	<string name="DontRotateLCDsDesc">No modo paisagem, não gire as telas do jogo. Use para jogos feitos para serem jogados com o DS na horizontal.</string>
+	<string name="Language">Idioma do firmware DS</string>
+	<string name="LanguageDesc">Idioma do sistema DS emulado. ROMs multilíngues seguem esta opção.</string>
+	<string name="Gameplay">Jogabilidade</string>
+	<string name="AddCheat">Adicionar um novo código Action Replay</string>
+	<string name="Cheats">Códigos</string>
+	<string name="Exit">Sair</string>
+	<string name="Edit">Editar</string>
+	<string name="Delete">Excluir</string>
+	<string name="Description">Descrição</string>
+	<string name="Code">Código</string>
+	<string name="EnableMicrophone">Ativar microfone</string>
+	<string name="EnableMicrophoneDesc">Usar o microfone do aparelho como microfone do DS.</string>
+	<string name="AlwaysTouch">Sempre permitir toque</string>
+	<string name="AlwaysTouchDesc">Sempre processa a tela de toque do DS, mesmo fora do modo de toque. Para jogos que exigem controles e tela de toque ao mesmo tempo.</string>
+	<string name="MaintainAspectRatio">Manter proporção</string>
+	<string name="MaintainAspectRatioDesc">Manter a proporção do DS; não esticar para preencher a tela.</string>
+	<string name="MainScreenOnly">Somente tela principal</string>
+	<string name="MainScreenOnlyDesc">Mostrar apenas a tela principal do jogo, ocultando a tela de toque.</string>
+	<string name="LidOpen">Tampa aberta</string>
+	<string name="SelectScreens">Selecionar telas</string>
+	<string name="SelectScreensDesc">Escolha quais telas do DS serão exibidas.</string>
+	<string name="Options">Opções</string>
+	<string name="ExecutionEngine">Motor de execução</string>
+	<string name="ExecutionEngineDesc">O motor usado para emular os processadores ARM do DS.</string>
+	<string name="SoundSyncMode">Modo de sincronia do som</string>
+	<string name="SoundSyncModeDesc">Sincronização do som do jogo. Sincronia dupla (sync/async) costuma funcionar e é mais rápida, mas às vezes é preciso usar Sync para vídeos ou voz.</string>
+	<string name="state_quick">salvamento rápido</string>
+	<string name="state_autosave">salvamento automático</string>
+	<string name="state_slot">slot %1$d</string>
+	<string name="status_saved">Salvo: %1$s</string>
+	<string name="status_restored">Carregado: %1$s</string>
+
+	<!-- V104: 真实存在的两个引擎分支 -->
+	<string-array name="executionengines2">
+		<item>arm_interpreter (interpretador · lento, mais compatível)</item>
+		<item>arm64_emit (JIT AArch64 · rápido, padrão)</item>
+	</string-array>
+	<string-array name="executionenginevalues">
+		<item>0</item>
+		<item>1</item>
+	</string-array>
+
+	<!-- V106: 应用界面语言（与 DS 固件语言分离） -->
+	<string name="AppLanguage">Idioma do app</string>
+	<string name="AppLanguageDesc">Idioma dos menus e diálogos deste app, independente do idioma do firmware do DS.</string>
+	<string name="AppLanguageCurrent">Idioma: %1$s</string>
+	<string name="applang_follow">Seguir o sistema</string>
+	<string-array name="applanguages">
+		<item>Seguir o sistema</item>
+		<item>简体中文</item>
+		<item>English</item>
+		<item>日本語</item>
+		<item>한국어</item>
+		<item>Deutsch</item>
+		<item>Français</item>
+		<item>Italiano</item>
+		<item>Nederlands</item>
+		<item>Português</item>
+		<item>Português (Brasil)</item>
+		<item>Română</item>
+		<item>עברית</item>
+	</string-array>
+	<string-array name="applanguagevalues">
+		<item></item>
+		<item>zh-rCN</item>
+		<item>en</item>
+		<item>ja</item>
+		<item>ko</item>
+		<item>de</item>
+		<item>fr</item>
+		<item>it</item>
+		<item>nl</item>
+		<item>pt</item>
+		<item>pt-BR</item>
+		<item>ro</item>
+		<item>he</item>
+	</string-array>
+</resources>

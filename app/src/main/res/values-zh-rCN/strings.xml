@@ -1,0 +1,333 @@
+<resources>
+    
+	<!-- Release 1 -->
+    <string name="app_name">nds4droid</string>
+    <string name="hello_world">测试程序!</string>
+    <string name="menu_settings">设置</string>
+    <string name="title_activity_main">nds4droid</string>
+	<string-array name="file_options">
+		<!--item>重命名</item--> 
+		<item>删除</item>
+		<!--item>剪切</item-->
+		<!--item>拷贝</item-->
+		<item>发送至...</item>
+	</string-array>
+	<string name="rom_error">读取ROM出错(</string>
+	<string name="OK">确定</string>
+	<string name="location">定位</string>
+    <string name="cant_read_folder">无法读取文件夹</string>
+    <string name="nnew">新建</string>
+    <string name="select">选择</string>
+    <string name="file_name">文件名：</string>
+    <string name="cancel">取消</string>
+    <string name="create">保存</string>
+    <string name="no_data">无数据</string>
+    <color name="gray">#ffff0000</color>
+    <string name="err">错误</string>
+    <string name="Load">读取</string>
+    <string name="QuickSave">快速保存</string>
+    <string name="QuickRestore">快速恢复</string>
+    <string name="SaveState">保存状态</string>
+    <string name="RestoreState">恢复状态</string>
+    <string name="Settings">设定</string>
+    
+    <!-- Release 2 -->
+    <string name="touchnotify">请点击顶部的“点击”按钮以切换键盘和触屏模式</string>
+    <string name="frameskip">跳帧</string>
+    <string name="frameskipdesc">在模拟状态下跳过多少帧，可以加速实现实时仿真</string>
+    <string name="vsync">VSync</string>
+    <string name="vsyncdesc">只在帧间绘制屏幕. 可以减慢仿真，如关闭会导致图像故障</string>
+    <string name="fps">显示 FPS</string>
+    <string name="fpsdesc">绘制 FPS 到屏幕</string>
+    <string name="showtouchmsg">显示触摸信息</string>
+    <string name="showtouchmsgdesc">在触屏和键盘模式间切换时，显示一条消息给用户</string>
+    
+    <!-- Release 3 -->
+    <string name="loading">加载中</string>    
+    
+    <!-- Release 4 -->
+    <string name="filter">屏幕过滤器</string>
+    <string name="filterdesc">过滤器用于调节屏幕分比率，在从任天堂DS屏幕转换到现有屏幕，高分辨率的过滤器会影响渲染性能.</string>
+    
+    <!-- Release 5 -->
+    <string name="threedrenderer">三维渲染器</string>
+    <string name="threedrendererdesc">选择三维渲染引擎</string>
+    <string name="sound">开启声音</string>
+    <string name="sounddesc">开启音频回放和音频处理。关闭此项可以提高性能</string>
+    <string name="showsoundmsg">显示声音信息</string>
+    <string name="showsoundmsgdesc">显示一条消息询问用户是否需要开启声音</string>
+    <string name="soundmsg">是否需要开启声音? 这会导致降低 3 到5 FPS 的性能</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+	
+	<!-- Release 8 -->
+    <string name="Display">Display</string>
+    <string name="Controls">Controls</string>
+    <string name="EditLayout">编辑按键布局</string>
+    <string name="EditLayoutDesc">编辑虚拟按键在屏幕上的位置</string>
+    <string name="UseTouchPort">竖屏按键</string>
+    <string name="UseTouchPortDesc">设备竖屏时使用虚拟按键</string>
+    <string name="UseTouchLand">横屏按键</string>
+    <string name="UseTouchLandDesc">手机横屏时使用虚拟按键</string>
+    <string name="ResetLayout">重置虚拟按键</string>
+    <string name="ResetLayoutDesc">重置虚拟按键到默认状态，包括布局与透明度。</string>
+    <string name="Sound">Sound</string>
+    <string name="LCDSwap">颠倒上下屏</string>
+    <string name="LCDSwapDesc">颠倒上屏和触摸屏</string>
+    <string name="ButtonTrans">按键透明度</string>
+    <string name="ButtonTransDesc">设置虚拟按键的透明度</string>
+    <string name="Haptic">按键震动</string>
+    <string name="HapticDesc">如果设备支持，可以开启按键震动</string>
+    <string name="KeymapDialogDesc">Press a key to to map to this button</string>
+    <string name="KeymapValuePreface">Currently mapped to</string>
+    <string name="EditKeymap">编辑按键映射</string>
+    <string name="EditKeymapDesc">映射到设备的实体按键上</string>
+    <string name="Up">上</string>
+    <string name="Down">下</string>
+    <string name="Left">左</string>
+    <string name="Right">右</string>
+    <string name="A">A</string>
+    <string name="B">B</string>
+    <string name="X">X</string>
+    <string name="Y">Y</string>
+    <string name="Select">Start</string>
+    <string name="Start">Select</string>
+    <string name="L">L</string>
+    <string name="R">R</string>
+    <string name="Touch">Touch</string>
+    
+    <!-- Release 10 -->
+    <string name="DontRotateLCDs">固定的方向屏幕</string>
+    <string name="DontRotateLCDsDesc">手机系统横屏时，上下屏幕不会翻转。用于横向持机的特殊游戏，如七日死。</string>
+    <string name="Language">DS 固件语言</string>
+    <string name="LanguageDesc">模拟器里 DS 主机的系统语言，多语言 ROM 会跟随它；下次读档时生效。</string>
+    <string name="Gameplay">Gameplay</string>
+    
+    <!-- Release 11 -->
+    <string name="AddCheat">添加新的金手指</string>
+    <string name="Cheats">金手指</string>
+    <string name="Exit">退出</string>
+    <string name="Edit">编辑</string>
+    <string name="Delete">删除</string>
+    <string name="Description">备注</string>
+    <string name="Code">代码</string>
+    
+    <!-- Release 12 -->
+    <string name="EnableMicrophone">模拟麦克风</string>
+    <string name="EnableMicrophoneDesc">使用设备的麦克风来模拟ds的麦克风（线控耳机麦克风可用）</string>
+    <string name="AlwaysTouch">总是允许触摸操作</string>
+    <string name="AlwaysTouchDesc">在虚拟按键操作的同时进行触摸操作，用于某些特殊游戏，如美妙世界。</string>
+    
+    <!-- Release 16 -->
+    <string name="MaintainAspectRatio">保持原有比例</string>
+    <string name="MaintainAspectRatioDesc">不会拉伸至全屏</string>
+	<string name="MainScreenOnly">Main screen only</string>
+	<string name="MainScreenOnlyDesc">Only display the main game screen, hiding the touch screen.</string>
+	<string name="LidOpen">打开上屏</string>
+    
+	<!-- Release 18 -->
+	<string name="SelectScreens">选择屏幕</string>
+	<string name="SelectScreensDesc">选择要显示的ds屏幕</string>
+	<string-array name="screen_options">
+	    <item>全部显示</item>
+	    <item>只显示上屏</item>
+	    <item>只显示下屏</item>
+	</string-array>
+	
+	<!-- Release 20 -->
+	<string name="Options">Options</string>
+	
+	<!-- Release 22 -->
+	<string name="ExecutionEngine">执行引擎</string>
+	<string name="ExecutionEngineDesc">The engine used to emulate the ARM processors of the DS.</string>
+	
+	<!-- Release 28 -->
+	<string name="SoundSyncMode">声音同步方式</string>
+	<string name="SoundSyncModeDesc">dual sync/async是通常选项，不会影响整体模拟速度。sync用来播放cg等，但是会稍微降低速度</string>
+    
+    <!-- Do not translate -->
+
+    
+
+	<!-- fork: UI 补齐 -->
+	<string name="menu_fill_toggle">铺满屏幕（拉伸）</string>
+	<string name="menu_on">开</string>
+	<string name="menu_off">关</string>
+	<string name="menu_resume">继续游戏</string>
+	<string name="menu_save_slot">存档到槽位…</string>
+	<string name="menu_restore_slot">从槽位读档…</string>
+	<string name="menu_back">返回</string>
+	<string name="menu_slot_save_title">存到哪个槽位？</string>
+	<string name="menu_slot_load_title">从哪个槽位读档？</string>
+	<string name="menu_autosave">自动存档</string>
+	<string name="menu_slot_prefix">槽位 %1$d</string>
+	<string name="menu_lid">合盖 / 开盖</string>
+	<string name="cannot_read_dir">无法读取该目录：缺少存储权限。请在系统设置 → 应用 → nds4droid → 权限中允许访问存储后重试</string>
+	<string name="storage_permission_hint">建议在系统设置中为本应用开启“所有文件访问”权限，否则无法浏览部分目录</string>
+	<string name="LoadFromPicker">从文件选择器加载（支持SD卡）</string>
+	<string name="ImportingRom">正在导入 ROM…</string>
+	<string name="ImportRomFailed">导入 ROM 失败：</string>
+
+	<!-- fork: UI 补齐 -->
+	<string name="JitSize">JIT 块大小</string>
+	<string name="JitSizeDesc">线程解释器/tinycc JIT 引擎每块的指令数。1 最精确，100 最快。</string>
+	<string name="about">关于</string>
+	<string name="about1">nds4droid 是一款自由、开源的任天堂 DS 模拟器。</string>
+	<string name="about2">nds4droid 凝聚了数十位贡献者无数小时的工作，模拟核心为 DeSmuME。</string>
+	<string name="about3">Jeffrey Quesnelle 是 nds4droid 的主要开发者。nds4droid 出自美国密歇根州 Sterling Heights。</string>
+	<string name="about4">特别感谢 gechdcb 贡献了线程解释器与 lightning JIT。</string>
+	<string name="about5">nds4droid 网站：http://nds4droid.com\nDeSmuME 网站：http://desmume.org</string>
+	<string name="EnableFog">启用雾效</string>
+	<string name="EnableFogDesc">使用软件渲染器时，处理雾效果。</string>
+	<string name="EnableAutosave">启用自动存档</string>
+	<string name="EnableAutosaveDesc">按固定间隔自动保存游戏状态。</string>
+	<string name="AutosaveFrequency">自动存档间隔</string>
+	<string name="AutosaveFrequencyDesc">自动存档功能的保存频率。</string>
+	<string name="Rescan">重新扫描</string>
+	<string name="FileBrowser">文件浏览器</string>
+	<string name="ScanningForROMs">正在扫描外部存储…</string>
+	<string name="DisableROMBrowser">禁用 ROM 浏览器</string>
+	<string name="DisableROMBrowserDesc">禁用自动扫描的 ROM 浏览器，启动时直接显示文件浏览器。</string>
+	<string name="state_quick">快速存档</string>
+	<string name="state_autosave">自动存档</string>
+	<string name="state_slot">槽位 %1$d</string>
+	<string name="status_saved">已保存：%1$s</string>
+	<string name="status_restored">已读取：%1$s</string>
+
+	<!-- V104: 真实存在的两个引擎分支 -->
+	<string-array name="executionengines2">
+		<item>arm_interpreter（解释器 · 慢，兼容性最好）</item>
+		<item>arm64_emit（AArch64 JIT · 快，默认）</item>
+	</string-array>
+	<string-array name="executionenginevalues">
+		<item>0</item>
+		<item>1</item>
+	</string-array>
+
+	<!-- V106: 应用界面语言（与 DS 固件语言分离） -->
+	<string name="AppLanguage">界面语言</string>
+	<string name="AppLanguageDesc">本应用菜单与对话框所使用的语言，与下面的 DS 固件语言互不影响。</string>
+	<string name="AppLanguageCurrent">当前：%1$s</string>
+	<string name="applang_follow">跟随系统</string>
+	<string-array name="applanguages">
+		<item>跟随系统</item>
+		<item>简体中文</item>
+		<item>English</item>
+		<item>日本語</item>
+		<item>한국어</item>
+		<item>Deutsch</item>
+		<item>Français</item>
+		<item>Italiano</item>
+		<item>Nederlands</item>
+		<item>Português</item>
+		<item>Português (Brasil)</item>
+		<item>Română</item>
+		<item>עברית</item>
+	</string-array>
+	<string-array name="applanguagevalues">
+		<item></item>
+		<item>zh-rCN</item>
+		<item>en</item>
+		<item>ja</item>
+		<item>ko</item>
+		<item>de</item>
+		<item>fr</item>
+		<item>it</item>
+		<item>nl</item>
+		<item>pt</item>
+		<item>pt-BR</item>
+		<item>ro</item>
+		<item>he</item>
+	</string-array>
+
+	<!-- V114: x86/x86_64 包用的是 AsmJit 后端，条目名不同 -->
+	<string-array name="executionengines2x86">
+		<item>arm_interpreter（解释器 · 慢，兼容性最好）</item>
+		<item>AsmJit（x86 原生 JIT · 快，实验）</item>
+	</string-array>
+
+	<!-- V118: 文件浏览器卷选项卡 -->
+	<string name="storage_internal">内部存储</string>
+	<string name="storage_external">SD 卡</string>
+
+	<!-- V119: 长按文件夹设为默认目录 -->
+	<string name="set_default_dir">设为浏览起点</string>
+	<string name="set_default_dir_msg">下次打开文件浏览器直接停在这里？
+存档目录不受影响。</string>
+	<string name="clear_rom_start">清除浏览起点</string>
+	<string name="grant_storage">授权存储</string>
+	<string name="no_rom_hint">未加载游戏\n打开菜单 → 载入游戏</string>
+	<string name="no_roms">没有扫描到游戏\n菜单 → 文件浏览器 选择 ROM</string>
+	<string-array name="threed_options">
+		<item>关闭（最快，不出 3D 层）</item>
+		<item>软件渲染（准确，较慢）</item>
+	</string-array>
+	<string-array name="threed_values">
+		<item>0</item>
+		<item>1</item>
+	</string-array>
+	<string name="Slot2Category">Slot-2 扩展槽</string>
+	<string name="Slot2Device">Slot-2 设备</string>
+	<string name="Slot2DeviceDesc">GBA 卡槽里插了什么。下次开始游戏时生效。</string>
+	<string name="Slot2GbaRom">GBA 卡带 ROM</string>
+	<string name="Slot2GbaRomDesc">点一下选 .gba 文件。仅当 Slot-2 设备选了“GBA 卡带”时才需要。</string>
+	<string name="Slot2GbaRomNone">未设置</string>
+	<string-array name="slot2_options">
+		<item>无</item>
+		<item>自动识别</item>
+		<item>震动包</item>
+		<item>GBA 卡带</item>
+		<item>内存扩展包</item>
+		<item>吉他握把</item>
+		<item>简易钢琴</item>
+		<item>打砖块旋钮</item>
+		<item>PassME</item>
+	</string-array>
+	<!-- V132: 存档 / 金手指的导入导出 -->
+	<string name="ExportSaves">导出存档</string>
+	<string name="ImportSaves">导入存档</string>
+	<string name="ImportCheats">导入金手指</string>
+	<string name="SaveTransfer">存档 / 金手指传递</string>
+	<string name="SaveTransferDesc">把即时存档和电池存档拷到 Download，或从那里拷回来。</string>
+	<string name="ExportDone">已导出 %1$d 个文件到\n%2$s</string>
+	<string name="ExportNothing">这个游戏还没有可导出的存档。</string>
+	<string name="ImportNothing">没找到这个游戏的备份。</string>
+	<string name="ImportConfirm">用备份覆盖当前存档？</string>
+	<string name="ImportDone">已导入 %1$d 个文件。重进游戏即可读到。</string>
+	<string name="CheatsImported">已导入 %1$d 条金手指。</string>
+	<string name="CheatsImportNone">这个文件里没找到 Action Replay 代码。</string>
+	<string name="NeedRom">请先载入游戏。</string>
+	<!-- V133: 画面后端 -->
+	<string-array name="videobackend_options">
+		<item>OpenGL + CUT2（平滑放大）</item>
+		<item>画布（兼容模式）</item>
+	</string-array>
+	<string-array name="videobackend_values">
+		<item>1</item>
+		<item>0</item>
+	</string-array>
+	<string name="videobackend">画面后端</string>
+	<string name="videobackenddesc">OpenGL 用 CUT2 边缘重建渲染上下两屏，在非整数倍放大下比最近邻锐利得多。若设备黑屏请改用画布模式。</string>
+	<string name="gl_fallback">本机 OpenGL 不可用，已切回画布渲染。</string>
+	<string name="menu_backend_gl">渲染后端：OpenGL + CUT2</string>
+	<string name="menu_backend_canvas">渲染后端：画布</string>
+	<string name="backend_switched">已切换，立即生效。</string>
+	<!-- V133: OpenGL 模式下的屏幕过滤器（对齐 Lemuroid：平滑 / 锐利 / LCD / CRT，外加 CUT2） -->
+	<string-array name="glfilter_options">
+		<item>无（最近邻）</item>
+		<item>平滑（双线性）</item>
+		<item>锐利（Sharp Bilinear）</item>
+		<item>LCD（网格）</item>
+		<item>CRT（扫描线）</item>
+		<item>CUT2（三角放大，推荐）</item>
+	</string-array>
+	<string-array name="glfilter_values">
+		<item>0</item>
+		<item>1</item>
+		<item>2</item>
+		<item>3</item>
+		<item>4</item>
+		<item>5</item>
+	</string-array>
+	<string name="glfilterdesc">OpenGL 后端可用的滤镜：无 / 平滑 / 锐利 / LCD / CRT / CUT2，共六档。</string>
+</resources>

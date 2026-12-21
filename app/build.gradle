@@ -1,0 +1,63 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.opendoorstudios.ds4droid'
+    compileSdk 35
+    ndkVersion '25.2.9519653'
+
+    defaultConfig {
+        applicationId 'com.opendoorstudios.ds4droid'
+        // 原 minSdk 10：NDK 25 支持的最低平台为 21，且 64 位 ABI 要求 21+
+        minSdk 21
+        targetSdk 33
+        versionCode 137
+        versionName '137-menu-tint'
+
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64'
+        }
+
+        externalNativeBuild {
+            ndkBuild {
+                arguments 'APP_PLATFORM=android-21'
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path 'src/main/jni/Android.mk'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+            // 便于直接安装测试；正式发布请替换为自己的 keystore
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    packagingOptions {
+        jniLibs {
+            // 老内核依赖 gunzip 的未压缩 .so 加载方式，保持默认即可
+            useLegacyPackaging true
+        }
+    }
+}
+
+dependencies {
+    // OUYA 手柄 SDK（NVIDIA OUYA 主机，已停产，保留以兼容旧档）
+    implementation files('libs/ouya-sdk.jar')
+}

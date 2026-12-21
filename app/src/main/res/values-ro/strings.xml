@@ -1,0 +1,246 @@
+<resources>
+    
+	<!-- Release 1 -->
+    <string name="app_name">nds4droid</string>
+    <string name="hello_world">Bună ziua lume!</string>
+    <string name="menu_settings">Setări</string>
+    <string name="title_activity_main">nds4droid</string>
+	<string-array name="file_options">
+		<!--item>Rename</item--> 
+		<item>Delete</item>
+		<!--item>Cut</item-->
+		<!--item>Copy</item-->
+		<item>Send To...</item>
+	</string-array>
+	<string name="rom_error">A fost o eroare la încărcarea acest ROM :(</string>
+	<string name="OK">OK</string>
+	<string name="location">Locație</string>
+    <string name="cant_read_folder">Dosarul nu poate fi citit!</string>
+    <string name="nnew">Nou</string>
+    <string name="select">Selecționează</string>
+    <string name="file_name">Fișier:</string>
+    <string name="cancel">Anulează</string>
+    <string name="create">Salvează</string>
+    <string name="no_data">Nu există date</string>
+    <color name="gray">#ffff0000</color>
+    <string name="err">Eroare</string>
+    <string name="Load">Încarcă</string>
+    <string name="QuickSave">Salvare rapidă</string>
+    <string name="QuickRestore">Refacere rapidă</string>
+    <string name="SaveState">Salvare de stare</string>
+    <string name="RestoreState">Refacere de stare</string>
+    <string name="Settings">Setări</string>
+    
+    <!-- Release 2 -->
+    <string name="touchnotify">Pentru a comuta între modul de atingere și modul de tastatură, apăsați butonul "atingere" de sus</string>
+    <string name="frameskip">Sari cadru</string>
+    <string name="frameskipdesc">Câte cadre să săriți când emulați. Ajută să încetiniți emulația ca în timp real.</string>
+    <string name="vsync">VSync</string>
+    <string name="vsyncdesc">Desenează pe ecran numai între cadre. Poate încetini emulația, dar oprirea poate cauza erori grafice.</string>
+    <string name="fps">Arată FPS</string>
+    <string name="fpsdesc">Desenează FPS-ul pe ecran.</string>
+    <string name="showtouchmsg">Arată mesajul de atingere</string>
+    <string name="showtouchmsgdesc">Afișează un mesaj utilizatorului explicând modul de comutare pentru atingere / tastatura.</string>
+    
+    <!-- Release 3 -->
+    <string name="loading">Încărcare</string>    
+    
+    <!-- Release 4 -->
+    <string name="filter">Filtru de ecran</string>
+    <string name="filterdesc">Filtru utilizat pentru conversia extinsă la rezoluția Nintendo DS pe ecran. Filtre de calitate mai ridicată pot degrada performanța.</string>
+    
+    <!-- Release 5 -->
+    <string name="threedrenderer">Randare 3D</string>
+    <string name="threedrendererdesc">Care motor de randare 3D să fie folosit.</string>
+    <string-array name ="threed_options">
+        <item>Nici unul</item>
+        <item>OpenGL</item>
+        <item>Software</item>
+    </string-array>
+    <string name="sound">Activează sunet</string>
+    <string name="sounddesc">Activează prelucrarea și redarea audio. Dezactivarea poate crește performanța.</string>
+    <string name="showsoundmsg">Arată mesajul pentru sunet</string>
+    <string name="showsoundmsgdesc">Afișează o întrebare pentru utilizator întrebînd dacă dorește să activeze.</string>
+    <string name="soundmsg">Vrei să activezi sunetul? Acest lucru poate duce la o pierdere de performanță între 3 și 5 FPS.</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+    
+    <!-- Release 8 -->
+    <string name="Display">Afișează</string>
+    <string name="Controls">Controale</string>
+    <string name="EditLayout">Editează amplasarea controalelor</string>
+    <string name="EditLayoutDesc">Editează unde sunt controalele de atingere plasate pe ecran.</string>
+    <string name="UseTouchPort">Butoane de atingere portret</string>
+    <string name="UseTouchPortDesc">Utilizați butoanele de atingere de pe ecran în modul portret.</string>
+    <string name="UseTouchLand">Butoane de atingere peisaj</string>
+    <string name="UseTouchLandDesc">Utilizați butoanele de atingere de pe ecran în modul peisaj.</string>
+    <string name="ResetLayout">Resetează amplasarea controalelor</string>
+    <string name="ResetLayoutDesc">Resetează amplasarea controalelor de atingere la forma initiala.</string>
+    <string name="Sound">Sunet</string>
+    <string name="LCDSwap">Schimba LCD-uri</string>
+    <string name="LCDSwapDesc">Selectați pentru a schimba amplasarea LCD-ului principal și de atingere.</string>
+    <string name="ButtonTrans">Transparența butoanelor</string>
+    <string name="ButtonTransDesc">Cât de transparente ar trebui să fie butoanele de atingere de pe ecran</string>
+    <string name="Haptic">Răspuns tactil</string>
+    <string name="HapticDesc">Oferă răspuns tactil când este apăsat butonul dacă dispozitivul îl suportă.</string>
+    <string name="KeymapDialogDesc">Apasă o tastă pentru a mapa a acest buton</string>
+    <string name="KeymapValuePreface">În prezent mapat la</string>
+    <string name="EditKeymap">Editează mapări de chei</string>
+    <string name="EditKeymapDesc">Editează mapări de chei de hardware la butoane de DS.</string>
+    <string name="Up">Sus</string>
+    <string name="Down">Jos</string>
+    <string name="Left">Stânga</string>
+    <string name="Right">Dreapta</string>
+    <string name="A">A</string>
+    <string name="B">B</string>
+    <string name="X">X</string>
+    <string name="Y">Y</string>
+    <string name="Select">Început</string>
+    <string name="Start">Selecționează</string>
+    <string name="L">L</string>
+    <string name="R">R</string>
+    <string name="Touch">Atinge</string>
+    
+    <!-- Release 10 -->
+    <string name="DontRotateLCDs">Nu rotiți LCD-uri</string>
+    <string name="DontRotateLCDsDesc">În modul peisaj, nu rotiți LCD-uri de joc. Folosiți pentru jocurile care au fost concepute pentru a fi jucate când DS-ul este ținut lateral.</string>
+    <string name="Language">Limba firmware-ului DS</string>
+    <string name="LanguageDesc">Limba sistemului DS emulat. ROM-urile multilingve folosesc această setare.</string>
+    <string name="Gameplay">Modul de joc</string>
+    
+    <!-- Release 11 -->
+    <string name="AddCheat">Adaugă un nou truc de reluare de acțiune</string>
+    <string name="Cheats">Truc</string>
+    <string name="Exit">Ieșire</string>
+    <string name="Edit">Editare</string>
+    <string name="Delete">Ștergere</string>
+    <string name="Description">Descriere</string>
+    <string name="Code">Cod</string>
+    
+    <!-- Release 12 -->
+    <string name="EnableMicrophone">Activează microfonul</string>
+    <string name="EnableMicrophoneDesc">Folosește microfonul aparatului ca microfonul DS-ului</string>
+    <string name="AlwaysTouch">Permite atingerea întotdeauna</string>
+    <string name="AlwaysTouchDesc">Procesează întotdeauna ecranul tactil DS, chiar și atunci când nu este în modul de atingere. Pentru jocurile care necesită utilizarea controalelor și ecranul tactil în același timp.</string>
+    
+    <!-- Release 16 -->
+    <string name="MaintainAspectRatio">Menține raportul de aspect</string>
+    <string name="MaintainAspectRatioDesc">Menține raportul de aspect al DS-ului; nu-l întinde pentru a se potrivi pe ecran.</string>
+	<string name="MainScreenOnly">Numai ecranul principal</string>
+	<string name="MainScreenOnlyDesc">Afișează numai ecranul de joc principal, ascunde ecranul tactil.</string>
+	<string name="LidOpen">Capacul deschis</string>
+    
+	<!-- Release 18 -->
+	<string name="SelectScreens">Selectează ecrane</string>
+	<string name="SelectScreensDesc">Selectează care ecran DS va fi arătat.</string>
+	<string-array name="screen_options">
+	    <item>Amândouă</item>
+	    <item>Cel principal</item>
+	    <item>Cel atins</item>
+	</string-array>
+	
+	<!-- Release 20 -->
+	<string name="Options">Opțiuni</string>
+	
+	<!-- Release 22 -->
+	<string name="ExecutionEngine">Motorul de execuție</string>
+	<string name="ExecutionEngineDesc">Motorul folosit pentru a emula procesoarele ARM ale DS-ului.</string>
+	
+	<!-- Release 28 -->
+	<string name="SoundSyncMode">Modul de sincronizare al sunetului</string>
+	<string name="SoundSyncModeDesc">Sincronizarea sunetului. Sync/async dublu este de obicei acceptabil și mai rapid, dar Sync este uneori necesar pentru filme sau voce.</string>
+	
+    <!-- Do not translate -->
+    
+
+	<!-- fork: UI 补齐 -->
+	<string name="menu_fill_toggle">Umple ecranul (întinde)</string>
+	<string name="menu_on">Pornit</string>
+	<string name="menu_off">Oprit</string>
+	<string name="menu_resume">Reia jocul</string>
+	<string name="menu_save_slot">Salvează în slot…</string>
+	<string name="menu_restore_slot">Încarcă din slot…</string>
+	<string name="menu_back">Înapoi</string>
+	<string name="menu_slot_save_title">În ce slot salvezi?</string>
+	<string name="menu_slot_load_title">Din ce slot încarci?</string>
+	<string name="menu_autosave">Salvare automată</string>
+	<string name="menu_slot_prefix">Slot %1$d</string>
+	<string name="menu_lid">Închide / deschide capacul</string>
+	<string name="cannot_read_dir">Folderul nu poate fi citit: lipsește permisiunea de stocare. Permite accesul din Setări → Aplicații → nds4droid → Permisiuni și încearcă din nou.</string>
+	<string name="storage_permission_hint">Acordă acestei aplicații „Acces la toate fișierele” din setările sistemului, altfel unele foldere nu pot fi răsfoite.</string>
+	<string name="LoadFromPicker">Încarcă din selectorul de fișiere (card SD acceptat)</string>
+	<string name="ImportingRom">Se importă ROM-ul…</string>
+	<string name="ImportRomFailed">Importul ROM-ului a eșuat: </string>
+
+	<!-- i18n 补齐 -->
+	<string name="JitSize">Dimensiunea blocului JIT</string>
+	<string name="JitSizeDesc">Pentru motoarele interpretor cu fire de execuție / tinycc JIT, cât de mare să fie fiecare bloc JIT. 1 este cel mai precis, 100 cel mai rapid.</string>
+	<string name="about">Despre</string>
+	<string name="about1">nds4droid este un emulator Nintendo DS gratuit și open source.</string>
+	<string name="about2">nds4droid este rezultatul a nenumărate ore de muncă ale zecilor de contribuitori. Nucleul de emulare folosit este DeSmuME.</string>
+	<string name="about3">Jeffrey Quesnelle este dezvoltatorul principal al nds4droid. nds4droid este un produs din Sterling Heights, Michigan, Statele Unite ale Americii.</string>
+	<string name="about4">Mulțumiri speciale lui gechdcb pentru contribuția la interpretorul cu fire de execuție și la JIT-ul lightning.</string>
+	<string name="about5">Site nds4droid: http://nds4droid.com\nSite DeSmuME: http://desmume.org</string>
+	<string name="EnableFog">Activează ceața</string>
+	<string name="EnableFogDesc">La randarea software, activează procesarea efectelor de ceață.</string>
+	<string name="EnableAutosave">Activează salvarea automată</string>
+	<string name="EnableAutosaveDesc">Salvează automat starea jocului la un interval regulat.</string>
+	<string name="AutosaveFrequency">Frecvența salvării automate</string>
+	<string name="AutosaveFrequencyDesc">Cât de des salvează automat starea jocului.</string>
+	<string name="Rescan">Rescanare</string>
+	<string name="FileBrowser">Explorator de fișiere</string>
+	<string name="ScanningForROMs">Se scanează stocarea externă…</string>
+	<string name="DisableROMBrowser">Dezactivează navigatorul de ROM-uri</string>
+	<string name="DisableROMBrowserDesc">Dezactivează scanarea automată a ROM-urilor; afișează direct exploratorul de fișiere la pornire.</string>
+	<string name="state_quick">salvare rapidă</string>
+	<string name="state_autosave">salvare automată</string>
+	<string name="state_slot">slotul %1$d</string>
+	<string name="status_saved">Salvat: %1$s</string>
+	<string name="status_restored">Încărcat: %1$s</string>
+
+	<!-- V104: 真实存在的两个引擎分支 -->
+	<string-array name="executionengines2">
+		<item>arm_interpreter (interpretor · lent, cel mai compatibil)</item>
+		<item>arm64_emit (JIT AArch64 · rapid, implicit)</item>
+	</string-array>
+	<string-array name="executionenginevalues">
+		<item>0</item>
+		<item>1</item>
+	</string-array>
+
+	<!-- V106: 应用界面语言（与 DS 固件语言分离） -->
+	<string name="AppLanguage">Limba aplicației</string>
+	<string name="AppLanguageDesc">Limba meniurilor și ferestrelor acestei aplicații, independentă de limba firmware-ului DS.</string>
+	<string name="AppLanguageCurrent">Limba: %1$s</string>
+	<string name="applang_follow">Urmează sistemul</string>
+	<string-array name="applanguages">
+		<item>Urmează sistemul</item>
+		<item>简体中文</item>
+		<item>English</item>
+		<item>日本語</item>
+		<item>한국어</item>
+		<item>Deutsch</item>
+		<item>Français</item>
+		<item>Italiano</item>
+		<item>Nederlands</item>
+		<item>Português</item>
+		<item>Português (Brasil)</item>
+		<item>Română</item>
+		<item>עברית</item>
+	</string-array>
+	<string-array name="applanguagevalues">
+		<item></item>
+		<item>zh-rCN</item>
+		<item>en</item>
+		<item>ja</item>
+		<item>ko</item>
+		<item>de</item>
+		<item>fr</item>
+		<item>it</item>
+		<item>nl</item>
+		<item>pt</item>
+		<item>pt-BR</item>
+		<item>ro</item>
+		<item>he</item>
+	</string-array>
+</resources>

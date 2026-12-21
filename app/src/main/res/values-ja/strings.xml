@@ -1,0 +1,246 @@
+<resources>
+    
+	<!-- Release 1 -->
+    <string name="app_name">nds4droid</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="menu_settings">設定</string>
+    <string name="title_activity_main">nds4droid</string>
+	<string-array name="file_options">
+		<!--item>Rename</item--> 
+		<item>Delete</item>
+		<!--item>Cut</item-->
+		<!--item>Copy</item-->
+		<item>Send To...</item>
+	</string-array>
+	<string name="rom_error">ROMのロード中にエラーが発生しました :(</string>
+	<string name="OK">OK</string>
+	<string name="location">ROMの場所</string>
+    <string name="cant_read_folder">このフォルダは読み込めません</string>
+    <string name="nnew">新規</string>
+    <string name="select">選択</string>
+    <string name="file_name">ファイル名:</string>
+    <string name="cancel">キャンセル</string>
+    <string name="create">セーブ</string>
+    <string name="no_data">データ無し</string>
+    <color name="gray">#ffff0000</color>
+    <string name="err">エラー</string>
+    <string name="Load">ROMのロード</string>
+    <string name="QuickSave">すぐにセーブ</string>
+    <string name="QuickRestore">すぐに再開</string>
+    <string name="SaveState">スロットにセーブ</string>
+    <string name="RestoreState">スロットから再開</string>
+    <string name="Settings">設定</string>
+    
+    <!-- Release 2 -->
+    <string name="touchnotify">タッチモードとキーパッドモードは、画面中央のtouchボタンで切り替わります</string>
+    <string name="frameskip">フレームスキップ</string>
+    <string name="frameskipdesc">フレーム描画を適宜スキップすることで、ゲームのリアルタイム性が向上します。</string>
+    <string name="vsync">垂直同期</string>
+    <string name="vsyncdesc">オフにすることでゲーム速度は向上しますが、描画に異常が発生する場合があります。</string>
+    <string name="fps">FPS表示</string>
+    <string name="fpsdesc">画面上にFPSを表示します。</string>
+    <string name="showtouchmsg">タッチメッセージを表示</string>
+    <string name="showtouchmsgdesc">タッチモード・キーパッドモードの切替を説明するメッセージを表示します。</string>
+    
+    <!-- Release 3 -->
+    <string name="loading">ロード中</string>    
+    
+    <!-- Release 4 -->
+    <string name="filter">スクリーンフィルタ</string>
+    <string name="filterdesc">ゲーム本来の解像度を、端末画面の解像度へと変換する際のフィルタを選択します。高品質なフィルタほどゲーム速度の低下を招きます。</string>
+    
+    <!-- Release 5 -->
+    <string name="threedrenderer">3Dレンダラ</string>
+    <string name="threedrendererdesc">３Dレンダリングエンジンを選択します。</string>
+    <string-array name ="threed_options">
+        <item>なし</item>
+        <item>OpenGL</item>
+        <item>ソフトウェア処理</item>
+    </string-array>
+    <string name="sound">サウンド有効化</string>
+    <string name="sounddesc">ゲームサウンドの有無を設定します。無効化により、ゲーム速度が向上する場合があります。</string>
+    <string name="showsoundmsg">サウンドメッセージ表示</string>
+    <string name="showsoundmsgdesc">サウンドを有効化するか否かについて尋ねます。</string>
+    <string name="soundmsg">サウンドを有効化しますか？（３～５FPS分の遅延が発生する場合があります）</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+    
+    <!-- Release 8 -->
+    <string name="Display">Display</string>
+    <string name="Controls">Controls</string>
+    <string name="EditLayout">タッチボタン位置調整</string>
+    <string name="EditLayoutDesc">各タッチボタンの、画面上の位置を調整します。</string>
+    <string name="UseTouchPort">ボタン表示(ポートレート時)</string>
+    <string name="UseTouchPortDesc">ポートレートモード(画面縦長)時にタッチボタンを表示します。</string>
+    <string name="UseTouchLand">ボタン表示(ランドスケープ時)</string>
+    <string name="UseTouchLandDesc">ランドスケープモード(画面横長)時にタッチボタンを表示します。</string>
+    <string name="ResetLayout">タッチボタンの位置設定初期化</string>
+    <string name="ResetLayoutDesc">タッチボタンの位置を初期化します。</string>
+    <string name="Sound">サウンド</string>
+    <string name="LCDSwap">LCD画面入替</string>
+    <string name="LCDSwapDesc">メイン画面とタッチ画面の位置を入れ替えます。</string>
+    <string name="ButtonTrans">タッチボタンの透明度</string>
+    <string name="ButtonTransDesc">タッチボタンの透明度を調整します。</string>
+    <string name="Haptic">触覚フィードバック</string>
+    <string name="HapticDesc">タッチボタン押下に伴う触覚フィードバックを有効化します(端末がサポートしている場合)。</string>
+    <string name="KeymapDialogDesc">このタッチボタンに対応させたいキーを押してください。</string>
+    <string name="KeymapValuePreface">現在の割り当て：</string>
+    <string name="EditKeymap">ハードウェアキーマッピング</string>
+    <string name="EditKeymapDesc">端末のハードウェアキーをDSのボタンに対応させます。</string>
+    <string name="Up">Up</string>
+    <string name="Down">Down</string>
+    <string name="Left">Left</string>
+    <string name="Right">Right</string>
+    <string name="A">A</string>
+    <string name="B">B</string>
+    <string name="X">X</string>
+    <string name="Y">Y</string>
+    <string name="Select">Start</string>
+    <string name="Start">Select</string>
+    <string name="L">L</string>
+    <string name="R">R</string>
+    <string name="Touch">Touch</string>
+    
+    <!-- Release 10 -->
+    <string name="DontRotateLCDs">画面回転無効化</string>
+    <string name="DontRotateLCDsDesc">ランドスケープモードにおけるLCD画面のローテーションを無効化します。</string>
+    <string name="Language">DS ファームウェア言語</string>
+    <string name="LanguageDesc">エミュレートする DS 本体のシステム言語。多言語 ROM がこれに従います。</string>
+    <string name="Gameplay">ゲームプレイ</string>
+    
+    <!-- Release 11 -->
+    <string name="AddCheat">プロアクションリプレイのチートを新規追加</string>
+    <string name="Cheats">チート</string>
+    <string name="Exit">終了</string>
+    <string name="Edit">編集</string>
+    <string name="Delete">削除</string>
+    <string name="Description">説明</string>
+    <string name="Code">コード</string>
+    
+    <!-- Release 12 -->
+    <string name="EnableMicrophone">マイク有効化</string>
+    <string name="EnableMicrophoneDesc">端末のマイクをDSのマイクとして使用します。</string>
+    <string name="AlwaysTouch">タッチを常時有効化</string>
+    <string name="AlwaysTouchDesc">タッチモード時でなくとも、常時DSタッチスクリーンを処理します。タッチとキー操作を同時に要求するゲームに対して有効です。</string>
+    
+    <!-- Release 16 -->
+    <string name="MaintainAspectRatio">アスペクト比を保持</string>
+    <string name="MaintainAspectRatioDesc">DSのアスペクト比を保持</string>
+	<string name="MainScreenOnly">メイン画面のみ</string>
+	<string name="MainScreenOnlyDesc">タッチスクリーンを隠し、メインのゲーム画面のみ表示</string>
+	<string name="LidOpen">蓋を開ける</string>
+    
+	<!-- Release 18 -->
+	<string name="SelectScreens">画面選択</string>
+	<string name="SelectScreensDesc">どのDS画面を表示するか選択</string>
+	<string-array name="screen_options">
+	    <item>両方</item>
+	    <item>メイン</item>
+	    <item>タッチ</item>
+	</string-array>
+	
+	<!-- Release 20 -->
+	<string name="Options">オプション</string>
+	
+	<!-- Release 22 -->
+	<string name="ExecutionEngine">実行エンジン</string>
+	<string name="ExecutionEngineDesc">DSのARMプロセッサをエミュレートするエンジン</string>
+	
+	<!-- Release 28 -->
+	<string name="SoundSyncMode">サウンド同期モード</string>
+	<string name="SoundSyncModeDesc">ゲームサウンドの同期。同期・非同期併用で通常は問題ありませんが、音声や動画再生に有用な場合があります</string>
+	
+    <!-- Do not translate -->
+
+
+	<!-- fork: UI 补齐 -->
+	<string name="menu_fill_toggle">画面を拡大して埋める</string>
+	<string name="menu_on">オン</string>
+	<string name="menu_off">オフ</string>
+	<string name="menu_resume">ゲームを再開</string>
+	<string name="menu_save_slot">スロットにセーブ…</string>
+	<string name="menu_restore_slot">スロットからロード…</string>
+	<string name="menu_back">戻る</string>
+	<string name="menu_slot_save_title">どのスロットにセーブしますか？</string>
+	<string name="menu_slot_load_title">どのスロットからロードしますか？</string>
+	<string name="menu_autosave">オートセーブ</string>
+	<string name="menu_slot_prefix">スロット %1$d</string>
+	<string name="menu_lid">蓋を閉じる／開く</string>
+	<string name="cannot_read_dir">フォルダを読み取れません：ストレージ権限がありません。設定 → アプリ → nds4droid → 権限 でストレージへのアクセスを許可して再試行してください。</string>
+	<string name="storage_permission_hint">システム設定で本アプリに「すべてのファイルへのアクセス」を許可してください。許可しないと一部のフォルダを参照できません。</string>
+	<string name="LoadFromPicker">ファイル選択から読み込む（SDカード対応）</string>
+	<string name="ImportingRom">ROM をインポート中…</string>
+	<string name="ImportRomFailed">ROM のインポートに失敗しました：</string>
+
+	<!-- i18n 补齐 -->
+	<string name="JitSize">JIT ブロックサイズ</string>
+	<string name="JitSizeDesc">スレッド式インタプリタ／tinycc JIT エンジンでの 1 ブロックの大きさ。1 が最も正確で、100 が最速です。</string>
+	<string name="about">このアプリについて</string>
+	<string name="about1">nds4droid は無料・オープンソースのニンテンドーDS エミュレータです。</string>
+	<string name="about2">nds4droid は数十人の貢献者による膨大な作業の成果です。エミュレーションコアには DeSmuME を使用しています。</string>
+	<string name="about3">Jeffrey Quesnelle が nds4droid の主要開発者です。nds4droid はアメリカ合衆国ミシガン州スターリングハイツ発のプロダクトです。</string>
+	<string name="about4">スレッド式インタプリタと lightning JIT を提供してくださった gechdcb 氏に特に感謝します。</string>
+	<string name="about5">nds4droid サイト: http://nds4droid.com\nDeSmuME サイト: http://desmume.org</string>
+	<string name="EnableFog">フォグを有効にする</string>
+	<string name="EnableFogDesc">ソフトウェアレンダラ使用時にフォグ効果の処理を有効にします。</string>
+	<string name="EnableAutosave">オートセーブを有効にする</string>
+	<string name="EnableAutosaveDesc">一定間隔でゲームの状態を自動保存します。</string>
+	<string name="AutosaveFrequency">オートセーブの間隔</string>
+	<string name="AutosaveFrequencyDesc">オートセーブがゲームの状態を保存する頻度。</string>
+	<string name="Rescan">再スキャン</string>
+	<string name="FileBrowser">ファイルブラウザ</string>
+	<string name="ScanningForROMs">外部ストレージをスキャン中…</string>
+	<string name="DisableROMBrowser">ROM ブラウザを無効にする</string>
+	<string name="DisableROMBrowserDesc">自動スキャンする ROM ブラウザを無効にし、起動時にファイルブラウザを直接表示します。</string>
+	<string name="state_quick">クイックセーブ</string>
+	<string name="state_autosave">オートセーブ</string>
+	<string name="state_slot">スロット %1$d</string>
+	<string name="status_saved">セーブしました: %1$s</string>
+	<string name="status_restored">ロードしました: %1$s</string>
+
+	<!-- V104: 真实存在的两个引擎分支 -->
+	<string-array name="executionengines2">
+		<item>arm_interpreter（インタプリタ・低速、互換性重視）</item>
+		<item>arm64_emit（AArch64 JIT・高速、既定）</item>
+	</string-array>
+	<string-array name="executionenginevalues">
+		<item>0</item>
+		<item>1</item>
+	</string-array>
+
+	<!-- V106: 应用界面语言（与 DS 固件语言分离） -->
+	<string name="AppLanguage">アプリの言語</string>
+	<string name="AppLanguageDesc">このアプリのメニューとダイアログの言語。下の DS ファームウェア言語とは独立です。</string>
+	<string name="AppLanguageCurrent">言語: %1$s</string>
+	<string name="applang_follow">システムに従う</string>
+	<string-array name="applanguages">
+		<item>システムに従う</item>
+		<item>简体中文</item>
+		<item>English</item>
+		<item>日本語</item>
+		<item>한국어</item>
+		<item>Deutsch</item>
+		<item>Français</item>
+		<item>Italiano</item>
+		<item>Nederlands</item>
+		<item>Português</item>
+		<item>Português (Brasil)</item>
+		<item>Română</item>
+		<item>עברית</item>
+	</string-array>
+	<string-array name="applanguagevalues">
+		<item></item>
+		<item>zh-rCN</item>
+		<item>en</item>
+		<item>ja</item>
+		<item>ko</item>
+		<item>de</item>
+		<item>fr</item>
+		<item>it</item>
+		<item>nl</item>
+		<item>pt</item>
+		<item>pt-BR</item>
+		<item>ro</item>
+		<item>he</item>
+	</string-array>
+</resources>

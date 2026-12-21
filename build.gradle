@@ -1,0 +1,22 @@
+// 顶层构建脚本 —— 2026 现代化改造
+// 原配置：AGP 1.5.0 + jcenter（jcenter 已于 2022 年停止服务）
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.5.2'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}

@@ -1,0 +1,25 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+	
+	<GridView
+		android:id="@+id/list"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		
+		android:paddingLeft="@dimen/activity_horizontal_margin"
+		android:paddingRight="@dimen/activity_horizontal_margin"
+		
+		android:columnWidth="280dip"
+		android:numColumns="auto_fit"
+		android:stretchMode="columnWidth"
+		android:listSelector="#0000" />
+
+	<!-- V127: 数据库为空时（清过数据）别显示纯黑 -->
+	<TextView android:id="@+id/empty_hint"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"
+		android:layout_gravity="center" android:gravity="center"
+		android:text="@string/no_roms"
+		android:textColor="#BBBBBB" android:textSize="16sp" />
+	
+</FrameLayout>
